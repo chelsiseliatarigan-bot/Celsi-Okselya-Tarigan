@@ -1,0 +1,500 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#container{
+    width: 100%;
+    height: 300vh;
+    /* background-color: black; */
+    display: block;
+    margin: auto;
+}
+#kotakk{
+    width: 100%;
+    height: 300vh;
+    display: block;
+}
+.anjing1{
+    width: 100%;
+    height: 100vh;
+    /* background-color: aqua; */
+    display: flex;
+
+}
+.xo{
+    width: 20%;
+    height: 65vh;
+    background-color: black;
+    margin: auto;
+    display: block;
+}
+.xoo{
+    width: 40%;
+    height: 65vh;
+    background-color: black;
+    margin: auto;
+    display: block;
+}
+#dalam{
+    width: 90%;
+    height: 40vh;
+    margin: auto;
+    background-color:black rgb(96, 84, 84);
+
+}
+#bahlil{
+    width: 86%;
+    height: 40vh;
+    margin-left: 7%;
+    margin-top: 4vh;
+}
+#luar{
+    width: 90%;
+    height: 13vh;
+    margin: auto;
+    margin-top: 10vh;
+    background-color: bisque;
+
+}
+.anjing2{
+    width: 100%;
+    height: 100vh;
+    /* background-color: black; */
+    display: flex;
+    
+}
+.anjing3{
+    width: 100%;
+    height: 20vh;
+    /* background-color: aqua; */
+    
+}
+#lili{
+    width: 40%;
+    height: 90vh;
+    background-color: black;
+    margin: auto;
+    display: block;
+}
+#alas{
+    width: 90%;
+    height: 60vh;
+    margin: auto;
+    
+}
+
+#bahh{
+    width: 80%;
+    height: 50vh;
+    margin: auto;
+    margin-top: 5vh;
+    margin-left: 10%;
+}
+#captionn{
+    width: 80%;
+    height: 20vh;
+    margin: auto;
+    margin-top: 5vh;
+    background-color: rgba(229, 219, 207, 0.795);
+}
+#caption{
+    width: 80%;
+    height: 20vh;
+    margin: auto;
+    margin-top: 25vh;
+    background-color: rgb(116, 92, 62);
+}
+.lol{
+    width: 100%;
+    height: 50vh;
+    margin: auto;
+}
+#header{
+    width: 100%;
+    height:50vh;
+    display: block;
+    background-color: bisque;
+}
+#bkuss{
+    width: 100%;
+    height: 40vh;
+    margin: auto;
+    display: flex;
+}
+#infosaya{
+    /* background-color: burlywood; */
+    width: 100%;
+    height: 50vh;
+    display: block;}
+#menu{
+    width: 100%;
+    height: 10vh;
+    background-color: white;
+    margin: auto;
+    display: flex;
+    box-shadow: 3px 3px  3px 3px;
+}
+#gbrsaya{
+    height: 40vh;
+    width: 40%;
+    /* background-color: darkcyan; */
+    display: flex;
+}
+
+#fotoatas{
+    width: 100%;
+    height: 50vh;
+    background-color: black;
+    margin: auto;
+}
+#rorr{
+    width: 100%;
+    height: 30vh;
+    border-radius: 20px;
+}
+ /* kode kataaa+judul */
+#qw{
+    text-align: center;
+}
+
+ /* kode vidio */
+ .malu{
+    width: 80%;
+    height: 50vh;
+    margin-left: 10%;
+    margin-top: 10vh;
+    display: block;
+   
+}
+.oke{
+    width: 100%;
+    height: 70%;
+    /* background-color:rgb(61, 3, 3); */
+    display: flex;
+}
+#vdd{
+    width: 100%;
+    height: 70%;
+    /* background-color:rgb(61, 3, 3); */
+    margin: auto;
+    display: none;
+}
+#vddd{
+    width: 100%;
+    height: 70vh;
+    /* background-color: rgb(61, 3, 3); */
+    display: flex;
+    display: none;
+
+}
+#vdddd{
+    width: 100%;
+    height: 70vh;
+    /* background-color: rgba(6, 61, 103, 0.532); */
+    display: flex;
+    display: none;
+}
+#vddddd{
+    width: 100%;
+    height: 70vh;
+    /* background-color:rgb(61, 3, 3); */
+    display: flex;
+    display: none;
+}
+.sos{
+    color: white;
+    text-align: 50pt;
+    text-align: center;
+    margin: auto;
+}
+.vd{
+    width: 20%;
+    height: 20vh;
+    background-color: rgb(91, 2, 2);
+    display: flex;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px;
+}
+.vd:hover{
+    cursor: pointer;
+    background-color: darkseagreen;
+}
+
+#kanan{
+    width: 40%;
+    height: 70vh;
+    /* background-color:gold; */
+    
+}
+#kiri{
+    width: 45%;
+    margin-top: 5vh;
+    border-radius: 20px;
+    height: 70vh;
+    /* background-color:black; */
+   
+}
+
+    /* kode foto */
+#me{
+    height: 36vh;
+    width: 60%;
+    border-radius: 15vh;
+    margin-left: 20%;
+    margin-top: 2vh;
+      box-shadow: 5px 5px 10px;
+}
+#inisaya{
+    width: 40%;
+    height: 40vh;
+    display: block;
+    margin-left: 30%;
+    background-origin: padding-box;
+    border-radius: 25px;
+}
+#ig{
+    width: 20%;
+    height: 10vh;
+    margin-top: 5vh;
+    /* background-color: white; */
+    display: flex;
+}
+.gg{
+    width: 90%;
+    height: 4vh;
+    margin-bottom:3vh;
+
+}
+.gh{
+    text-align: center;
+    margin: auto;
+    margin-right: 80%;
+    margin-bottom: 10vh;
+}
+.igg{
+    width: 40%;
+    height: 10vh;
+    display: flex;
+}
+.iggg{
+    width: 60%;
+    height: 10vh;
+    display: flex;
+    
+}
+#namasaya{
+    width: 100%;
+    height: 40vh;
+    /* background-color: cornsilk; */
+    margin: auto;
+    display: block;
+
+
+}
+.setnama{
+
+  font-family: "Eater", serif;
+  font-weight: 400;
+  font-style: normal;
+    text-align: center;
+    margin: auto;
+    font-size: 30pt;
+    margin-bottom: 5vh;
+}
+.dfmenu{
+    width: 20vh;
+    background-color: brown;
+    color: white;
+    height: 6vh;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px;
+}
+.dfmenu:hover{
+    background-color: darkseagreen;
+    color: black;
+    cursor: pointer;
+    box-shadow: 10px 10px 15px;
+}
+#content{
+    width: 100%;
+    height: 200vh;
+    margin: auto;
+    display: block;
+    /* background-color: dimgrey; */
+}
+.cx{
+    font-size: 13pt;
+    text-align: center;
+}
+#isibranda{
+    width: 100%;
+    height: 102vh;
+    display: block;
+    /* background-color: pink; */
+   
+}
+#isiprofil{
+    width: 100%;
+    height: 102vh;
+    display: none;
+    background-color: burlywood; 
+     padding-top: 3vh;
+}
+#isiartikell{
+    padding-top: 3vh;
+    width: 100%;
+    height: 300vh;
+    display: none;
+    /* background-color: pink; */
+}
+#isigaleri{
+    width: 100%;
+    height: 300vh;
+    display: none;
+    /* background-color: pink; */
+}
+#isividioo{
+    width: 100%;
+    height: 102vh;
+    display: none;
+    /* background-color: rgba(144, 0, 24, 0.196); */
+}
+.isi{
+    width: 100%;
+    height: 40vh;
+    /* background-color: darkgreen; */
+    margin: auto;
+}
+.isii{
+    width: 100%;
+    height: 60vh;
+    /* background-color: darkgreen; */
+    margin: auto;
+}
+
+
+/* bagian profill */
+
+#okee{
+    width: 100%;
+    height: 102vh;
+    display: flex;
+    /* background-color: pink; */
+}
+#bagian2{
+    width: 60%;
+    height: 102vh;
+    /* background-color: chocolate; */
+    display: block;
+}
+.sd{
+    width: 100%;
+    height: 51vh;
+
+}
+.jr{
+    text-align: center;
+}
+.jrr{
+    text-align: left;
+}
+.jff{
+   text-align: left; 
+}
+.jrrr{
+    text-align: left;
+    font-size: 30pt;
+}
+.jfff{
+   text-align: left; 
+   font-size: 15pt;
+}
+.jf{
+   text-align: center; 
+}
+.fti{
+    width: 90%;
+    height: 45vh;
+    /* background-color: black; */
+    margin-left: 5%;
+    margin-top: 3vh;
+}
+.bub{
+    width: 80%;
+    height: 40vh;
+    margin: auto;
+    margin-top: 4vh;
+    margin-left: 10%;
+      box-shadow: 10px 10px 15px;
+}
+#bagian1{
+    width: 40%;
+    height: 102vh;
+    /* background-color: cornflowerblue; */
+    display: block;
+}
+
+
+
+
+/* .isiart{
+    width: 100%;
+    height: 100vh;
+    background-color:wheat;
+} */
+.isiartt{
+    width: 100%;
+    height: 30vh;
+    /* background-color:violet; */
+}
+.isiarttt{
+    width: 100%;
+    height: 100vh;
+    /* background-color: black; */
+    display: flex;
+}
+
+/* .isiartttt{
+    width: 100%;
+    height: 50vh;
+    display: block;
+    background-color:violet;
+} */
+
+
+
+
+.isigal{
+    width: 100%;
+    height: 50vh;
+    /* background-color: darkorchid; */
+}
+.isividi{
+    width: 100%;
+    height: 30vh;
+    /* background-color: brown; */
+    display: flex;
+}
+
+#bagiannya{
+    width: 100%;
+    height: 70vh;
+    /* background-color: darkgray; */
+    display: block;
+}
+
+/* bagian kode isi  */
+
+#halo{
+  font-family: "Nosifer", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+
+padding-top: 7vh;
+font-size: 10vh;
+text-align: center;
+margin-top: auto;
+color: black;
+}
